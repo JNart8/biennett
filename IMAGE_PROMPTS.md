@@ -24,6 +24,11 @@ Size: 1200 × 900 (4:3). A small white table panel sits on top of this image, so
 
 > Soft-focus photograph of a modern bank branch interior in the evening, clean architecture, glass and warm wood, blue ambient light with small warm orange lamp highlights. Shallow depth of field, everything gently blurred, calm and premium. No text, no logos, no people facing camera.
 
+## 2b. Software development tile: `images/service-software.jpg`
+Size: 1200 × 675 (16:9)
+
+> Close-up photograph of a developer's desk at dusk, a laptop and a second monitor showing blurred, out-of-focus lines of code in blue and orange syntax colours, a coffee cup, soft warm desk lamp light against a deep navy room. Shallow depth of field, calm and focused, cinematic. No readable text, no logos, no faces.
+
 ## 3. Cyber security tile: `images/service-security.jpg`
 Size: 1200 × 675 (16:9)
 

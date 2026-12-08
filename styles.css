@@ -311,7 +311,7 @@ a { color: inherit; }
 /* Optional photos: shown only once the image file actually loads (see script.js) */
 .art-photo { display: none; }
 .art-photo.is-loaded {
-  display: block; background: var(--img) center / cover no-repeat;
+  display: block; background: var(--img) var(--pos, center) / cover no-repeat;
 }
 .tile-art-ledger .art-photo.is-loaded { position: absolute; inset: 0; }
 .tile-art-ledger.has-photo::before {
